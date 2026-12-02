@@ -1,8 +1,17 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><title>card 01</title>
 <style>
+@font-face{font-family:'Paperlogy';font-weight:100;src:url('file:///home/user/verbgame/content/assets/fonts/Paperlogy/Paperlogy-1Thin.ttf')}
+@font-face{font-family:'Paperlogy';font-weight:200;src:url('file:///home/user/verbgame/content/assets/fonts/Paperlogy/Paperlogy-2ExtraLight.ttf')}
+@font-face{font-family:'Paperlogy';font-weight:300;src:url('file:///home/user/verbgame/content/assets/fonts/Paperlogy/Paperlogy-3Light.ttf')}
+@font-face{font-family:'Paperlogy';font-weight:400;src:url('file:///home/user/verbgame/content/assets/fonts/Paperlogy/Paperlogy-4Regular.ttf')}
+@font-face{font-family:'Paperlogy';font-weight:500;src:url('file:///home/user/verbgame/content/assets/fonts/Paperlogy/Paperlogy-5Medium.ttf')}
+@font-face{font-family:'Paperlogy';font-weight:600;src:url('file:///home/user/verbgame/content/assets/fonts/Paperlogy/Paperlogy-6SemiBold.ttf')}
+@font-face{font-family:'Paperlogy';font-weight:700;src:url('file:///home/user/verbgame/content/assets/fonts/Paperlogy/Paperlogy-7Bold.ttf')}
+@font-face{font-family:'Paperlogy';font-weight:800;src:url('file:///home/user/verbgame/content/assets/fonts/Paperlogy/Paperlogy-8ExtraBold.ttf')}
+@font-face{font-family:'Paperlogy';font-weight:900;src:url('file:///home/user/verbgame/content/assets/fonts/Paperlogy/Paperlogy-9Black.ttf')}
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{width:1080px;height:1920px;overflow:hidden}
-body{background:#121212;font-family:'Noto Sans CJK KR','Noto Sans KR',sans-serif;position:relative}
+body{background:#121212;font-family:'Paperlogy','Noto Sans CJK KR',sans-serif;position:relative}
 .pillwrap{position:absolute;left:0;right:0;top:226px;text-align:center}
 .pill{display:inline-block;border-radius:999px;padding:14px 44px;font-size:32px;font-weight:900;letter-spacing:2px;line-height:1.2;
   background:#FE5105;color:#121212;
@@ -64,6 +73,7 @@ body{background:#121212;font-family:'Noto Sans CJK KR','Noto Sans KR',sans-serif
 </div>
 <div class="handle">지나쌤영어  @jina.ssam_english</div>
 <script>
+document.fonts.ready.then(()=>{
 const r={};
 document.querySelectorAll('.cell').forEach(c=>{
   const cb=c.getBoundingClientRect(); const pad=34;
@@ -74,5 +84,6 @@ document.querySelectorAll('.cell').forEach(c=>{
     enLines:Math.round(c.querySelector('.en').getBoundingClientRect().height/50.2)};
 });
 const pre=document.createElement('pre');pre.id='measure';pre.style.display='none';pre.textContent=JSON.stringify(r);document.body.appendChild(pre);
+});
 </script>
 </body></html>

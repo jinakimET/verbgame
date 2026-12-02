@@ -2,6 +2,7 @@ import json, subprocess, os, re, sys
 
 ROOT = __import__("os").environ.get("NEWS_ROOT","/home/user/verbgame/content/2026-11-23-cnn")
 OUT = f"{ROOT}/02_bento"
+FONTDIR = os.environ.get('FONTDIR','/home/user/verbgame/content/assets/fonts/Paperlogy')
 os.makedirs(OUT, exist_ok=True)
 EXP = json.load(open(f"{ROOT}/01_news/expressions.json"))
 
@@ -86,9 +87,18 @@ def build(card):
 </div>""")
     html = f"""<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>card {card:02d}</title>
 <style>
+@font-face{{font-family:'Paperlogy';font-weight:100;src:url('file://{FONTDIR}/Paperlogy-1Thin.ttf')}}
+@font-face{{font-family:'Paperlogy';font-weight:200;src:url('file://{FONTDIR}/Paperlogy-2ExtraLight.ttf')}}
+@font-face{{font-family:'Paperlogy';font-weight:300;src:url('file://{FONTDIR}/Paperlogy-3Light.ttf')}}
+@font-face{{font-family:'Paperlogy';font-weight:400;src:url('file://{FONTDIR}/Paperlogy-4Regular.ttf')}}
+@font-face{{font-family:'Paperlogy';font-weight:500;src:url('file://{FONTDIR}/Paperlogy-5Medium.ttf')}}
+@font-face{{font-family:'Paperlogy';font-weight:600;src:url('file://{FONTDIR}/Paperlogy-6SemiBold.ttf')}}
+@font-face{{font-family:'Paperlogy';font-weight:700;src:url('file://{FONTDIR}/Paperlogy-7Bold.ttf')}}
+@font-face{{font-family:'Paperlogy';font-weight:800;src:url('file://{FONTDIR}/Paperlogy-8ExtraBold.ttf')}}
+@font-face{{font-family:'Paperlogy';font-weight:900;src:url('file://{FONTDIR}/Paperlogy-9Black.ttf')}}
 *{{margin:0;padding:0;box-sizing:border-box}}
 html,body{{width:1080px;height:1920px;overflow:hidden}}
-body{{background:{p['bg']};font-family:'Noto Sans CJK KR','Noto Sans KR',sans-serif;position:relative}}
+body{{background:{p['bg']};font-family:'Paperlogy','Noto Sans CJK KR',sans-serif;position:relative}}
 .pillwrap{{position:absolute;left:0;right:0;top:226px;text-align:center}}
 .pill{{display:inline-block;border-radius:999px;padding:14px 44px;font-size:32px;font-weight:900;letter-spacing:2px;line-height:1.2;
   background:{p['pill']};color:{p['pillfg']};
@@ -114,6 +124,7 @@ body{{background:{p['bg']};font-family:'Noto Sans CJK KR','Noto Sans KR',sans-se
 {''.join(cells)}
 <div class="handle">지나쌤영어  @jina.ssam_english</div>
 <script>
+document.fonts.ready.then(()=>{{
 const r={{}};
 document.querySelectorAll('.cell').forEach(c=>{{
   const cb=c.getBoundingClientRect(); const pad=34;
@@ -124,6 +135,7 @@ document.querySelectorAll('.cell').forEach(c=>{{
     enLines:Math.round(c.querySelector('.en').getBoundingClientRect().height/50.2)}};
 }});
 const pre=document.createElement('pre');pre.id='measure';pre.style.display='none';pre.textContent=JSON.stringify(r);document.body.appendChild(pre);
+}});
 </script>
 </body></html>"""
     path = f"{OUT}/card_{card:02d}.html"

@@ -59,7 +59,7 @@
   "example_en": "Drivers must bite the bullet as gas prices rise.",
   "example_ko": "기름값이 오르면서 운전자들은 이를 감수해야 한다.",
   "highlight": "bite the bullet",
-  "term_size": 58
+  "term_size": 66
  },
  {
   "id": "02-02",
@@ -69,8 +69,8 @@
   "type": "표현",
   "term": "weather the storm",
   "meaning_ko": "위기를 버텨내다",
-  "example_en": "The firm weathered the storm.",
-  "example_ko": "그 회사는 위기를 버텨냈다.",
+  "example_en": "We weathered the storm.",
+  "example_ko": "우리는 위기를 버텨냈다.",
   "highlight": "weathered the storm",
   "term_html": "weather<br>the storm"
  },

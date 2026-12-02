@@ -1,8 +1,17 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><title>card 02</title>
 <style>
+@font-face{font-family:'Paperlogy';font-weight:100;src:url('file:///home/user/verbgame/content/assets/fonts/Paperlogy/Paperlogy-1Thin.ttf')}
+@font-face{font-family:'Paperlogy';font-weight:200;src:url('file:///home/user/verbgame/content/assets/fonts/Paperlogy/Paperlogy-2ExtraLight.ttf')}
+@font-face{font-family:'Paperlogy';font-weight:300;src:url('file:///home/user/verbgame/content/assets/fonts/Paperlogy/Paperlogy-3Light.ttf')}
+@font-face{font-family:'Paperlogy';font-weight:400;src:url('file:///home/user/verbgame/content/assets/fonts/Paperlogy/Paperlogy-4Regular.ttf')}
+@font-face{font-family:'Paperlogy';font-weight:500;src:url('file:///home/user/verbgame/content/assets/fonts/Paperlogy/Paperlogy-5Medium.ttf')}
+@font-face{font-family:'Paperlogy';font-weight:600;src:url('file:///home/user/verbgame/content/assets/fonts/Paperlogy/Paperlogy-6SemiBold.ttf')}
+@font-face{font-family:'Paperlogy';font-weight:700;src:url('file:///home/user/verbgame/content/assets/fonts/Paperlogy/Paperlogy-7Bold.ttf')}
+@font-face{font-family:'Paperlogy';font-weight:800;src:url('file:///home/user/verbgame/content/assets/fonts/Paperlogy/Paperlogy-8ExtraBold.ttf')}
+@font-face{font-family:'Paperlogy';font-weight:900;src:url('file:///home/user/verbgame/content/assets/fonts/Paperlogy/Paperlogy-9Black.ttf')}
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{width:1080px;height:1920px;overflow:hidden}
-body{background:#17411B;font-family:'Noto Sans CJK KR','Noto Sans KR',sans-serif;position:relative}
+body{background:#17411B;font-family:'Paperlogy','Noto Sans CJK KR',sans-serif;position:relative}
 .pillwrap{position:absolute;left:0;right:0;top:226px;text-align:center}
 .pill{display:inline-block;border-radius:999px;padding:14px 44px;font-size:32px;font-weight:900;letter-spacing:2px;line-height:1.2;
   background:#ECF665;color:#0B2A10;
@@ -29,7 +38,7 @@ body{background:#17411B;font-family:'Noto Sans CJK KR','Noto Sans KR',sans-serif
 <div class="cell" id="cellA" style="left:48px;top:470px;width:580px;background:#ECF665;border:none;box-sizing:border-box;">
   <div class="top"><span class="chip" style="background:#17411B;color:#ECF665">01</span>
   <span class="tag" style="color:#17411B;border-color:#17411B">표현</span></div>
-  <div class="term big fix" style="color:#0B2A10;font-size:58px">bite the bullet</div>
+  <div class="term big fix" style="color:#0B2A10;font-size:66px">bite the bullet</div>
   <div class="mean" style="color:#17411B">(어려운 일을) 감수하다</div>
   <div class="line" style="background:rgba(11,42,16,.32)"></div>
   <div class="en" style="color:#0B2A10">Drivers must <b style="color:#ECF665;background:#17411B;border-radius:8px;padding:0 8px;-webkit-box-decoration-break:clone;box-decoration-break:clone">bite the <span class='nw'>bullet</span></b> as gas prices rise.</div>
@@ -41,8 +50,8 @@ body{background:#17411B;font-family:'Noto Sans CJK KR','Noto Sans KR',sans-serif
   <div class="term long" style="color:#0B2A10;">weather<br>the storm</div>
   <div class="mean" style="color:#0B7A30">위기를 버텨내다</div>
   <div class="line" style="background:rgba(11,42,16,.22)"></div>
-  <div class="en" style="color:#0B2A10">The firm <b style="color:#FFFFFF;background:#0B7A30;border-radius:8px;padding:0 8px;-webkit-box-decoration-break:clone;box-decoration-break:clone">weathered the <span class='nw'>storm</span></b>.</div>
-  <div class="ko" style="color:#2E4A33">그 회사는 위기를 버텨냈다.</div>
+  <div class="en" style="color:#0B2A10">We <b style="color:#FFFFFF;background:#0B7A30;border-radius:8px;padding:0 8px;-webkit-box-decoration-break:clone;box-decoration-break:clone">weathered the <span class='nw'>storm</span></b>.</div>
+  <div class="ko" style="color:#2E4A33">우리는 위기를 버텨냈다.</div>
 </div>
 <div class="cell" id="cellC" style="left:48px;top:1027px;width:380px;background:#0B2A10;border:2px solid #1E5A26;box-sizing:border-box;">
   <div class="top"><span class="chip" style="background:#2BC25E;color:#0B2A10">03</span>
@@ -64,6 +73,7 @@ body{background:#17411B;font-family:'Noto Sans CJK KR','Noto Sans KR',sans-serif
 </div>
 <div class="handle">지나쌤영어  @jina.ssam_english</div>
 <script>
+document.fonts.ready.then(()=>{
 const r={};
 document.querySelectorAll('.cell').forEach(c=>{
   const cb=c.getBoundingClientRect(); const pad=34;
@@ -74,5 +84,6 @@ document.querySelectorAll('.cell').forEach(c=>{
     enLines:Math.round(c.querySelector('.en').getBoundingClientRect().height/50.2)};
 });
 const pre=document.createElement('pre');pre.id='measure';pre.style.display='none';pre.textContent=JSON.stringify(r);document.body.appendChild(pre);
+});
 </script>
 </body></html>
