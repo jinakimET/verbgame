@@ -60,5 +60,17 @@
 43. Sky Blue 297 C ≈#8CCCE8, Forest Green 5535 C ≈#1E3628, Tangerine 1645 C ≈#E67442
 44. Butter Yellow 7401 C ≈#FBE8AD, Raspberry 7636 C ≈#AF2F48, Pistachio 580 C ≈#C7D5A0
 
+## E. 팬톤 2027 올해의 컬러 계열 (기준색 Aqua Splash 14-4812 TCX ≈#85CACE, 헥사는 화면에서 잰 근삿값 ≈)
+각 칩은 Aqua Splash + 짝꿍색 2색 조합이다.
+45. Aqua Splash ≈#85CACE + Lime Punch 13-0550 TCX ≈#C1D329
+46. Aqua Splash ≈#85CACE + Cherry 22-1567 ≈#9C0006 (이미지 라벨은 "22-1567 CHER")
+47. Aqua Splash ≈#85CACE + PMS 221 C #910048 (이미지 라벨 헥사, 화면 측정값 ≈#890149)
+48. Aqua Splash ≈#85CACE + Orange Slices 16-1355 TCX ≈#FE6B03 (이미지 라벨은 "TSX" 오타)
+49. Aqua Splash ≈#85CACE + Lavender 15-3817 TCX ≈#BBA9D1
+50. Aqua Splash ≈#85CACE + Surf Spray 19-4057 TCX ≈#3A5C7C
+51. Aqua Splash ≈#85CACE + Living Coral 16-1546 TCX ≈#FB6C5F
+52. Aqua Splash ≈#85CACE + Buttercup 12-0752 TCX ≈#FDE044
+53. Aqua Splash ≈#85CACE + Fruit Dove 17-2033 TCX ≈#F1ACB9
+
 ## 사용 기록 (뉴스 카드)
 쓴 번호: 1~6. 새 회차는 안 쓴 번호를 순서대로 3개 고른다. 10·17·19는 색 확인(≈)이 필요해 마지막 순위.
