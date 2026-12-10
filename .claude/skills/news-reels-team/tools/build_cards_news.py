@@ -85,6 +85,12 @@ def build(card):
   <div class="en" style="color:{c['sub']}">{example_html(e, c)}</div>
   <div class="ko" style="color:{c['ko']}">{glue(e['example_ko'])}</div>
 </div>""")
+    title = next((e["card_title"] for e in items if e.get("card_title")), "뉴스에서 듣는 영어 4가지.")
+    vs = ""
+    if any(e.get("vs") for e in items):
+        for (cx, cy) in ((640, 736), (440, 1293)):
+            vs += (f"<div class='vs' style='left:{cx-32}px;top:{cy-32}px;background:{p['pill']};color:{p['pillfg']};"
+                   f"box-shadow:0 8px 16px {p['pillshadow']}'>VS</div>")
     html = f"""<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>card {card:02d}</title>
 <style>
 @font-face{{font-family:'Paperlogy';font-weight:100;src:url('file://{FONTDIR}/Paperlogy-1Thin.ttf')}}
@@ -117,11 +123,12 @@ body{{background:{p['bg']};font-family:'Paperlogy','Noto Sans CJK KR',sans-serif
 .en b{{font-weight:800}}
 .nw{{white-space:nowrap}}
 .ko{{font-size:27px;font-weight:500;line-height:1.5;margin-top:4px;word-break:keep-all}}
+.vs{{position:absolute;width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:900;letter-spacing:0;z-index:5}}
 .handle{{position:absolute;left:0;right:0;top:1588px;text-align:center;font-size:30px;font-weight:800;color:{p['head']};white-space:pre}}
 </style></head><body>
 <div class="pillwrap"><span class="pill">NEWS ENGLISH</span></div>
-<div class="title">뉴스에서 듣는 영어 4가지.</div>
-{''.join(cells)}
+<div class="title">{title}</div>
+{''.join(cells)}{vs}
 <div class="handle">지나쌤영어  @jina.ssam_english</div>
 <script>
 document.fonts.ready.then(()=>{{
