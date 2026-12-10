@@ -51,3 +51,26 @@ PALS = {
        _c("#C9A0A7", "#260920", "#6A1F0A", "#260920", "#4A2A40", "#6A1F0A", "#FFFFFF", "rgba(38,9,32,.26)", "#6A1F0A", "#FFFFFF", "#6A1F0A"),
        _c("#260920", "#FFFFFF", "#E8A58C", "#F6E9EA", "#D9BFC4", "#E8A58C", "#260920", "rgba(246,233,234,.28)", "#E8A58C", "#260920", "#E8A58C", "2px solid #5A2A52")),
 }
+
+PALS.update({
+ 18: _p(18, "Deep Maroon / Tomato Red / Neon Yellow", "#250104", "#FFF4E0", "#CDF73D", "#250104",
+       "rgba(0,0,0,.60)", "rgba(255,255,255,.50)", "rgba(80,100,0,.45)",
+       _c("#D71A06", "#FFFFFF", "#F6FFB8", "#FFFFFF", "#FFFFFF", "#CDF73D", "#250104", "rgba(255,255,255,.40)", "#CDF73D", "#250104", "#FFFFFF"),
+       _c("#CDF73D", "#250104", "#A81000", "#250104", "#3D1208", "#A81000", "#FFFFFF", "rgba(37,1,4,.24)", "#A81000", "#FFFFFF", "#A81000"),
+       _c("#3A0A08", "#FFF4E0", "#CDF73D", "#FFF4E0", "#E0CFC4", "#CDF73D", "#250104", "rgba(255,244,224,.28)", "#CDF73D", "#250104", "#CDF73D", "2px solid #6A1A12")),
+ 10: _p(10, "Raven Black / Powder Blue / Poppy Red", "#120808", "#F4FAFD", "#BDE3F7", "#120808",
+       "rgba(0,0,0,.70)", "rgba(255,255,255,.55)", "rgba(40,80,110,.40)",
+       _c("#D60A1E", "#FFFFFF", "#FFF0EC", "#FFFFFF", "#FFFFFF", "#BDE3F7", "#120808", "rgba(255,255,255,.40)", "#BDE3F7", "#120808", "#FFFFFF"),
+       _c("#BDE3F7", "#120808", "#B50A1A", "#120808", "#2A3A48", "#B50A1A", "#FFFFFF", "rgba(18,8,8,.24)", "#B50A1A", "#FFFFFF", "#B50A1A"),
+       _c("#1F1212", "#F4FAFD", "#BDE3F7", "#F4FAFD", "#C4D2DA", "#BDE3F7", "#120808", "rgba(244,250,253,.28)", "#BDE3F7", "#120808", "#BDE3F7", "2px solid #4A2A2A")),
+ 17: _p(17, "Raspberry Pink / Mellow White / Pastel Turquoise", "#C8296B", "#FEFDFE", "#8FF5C8", "#3A0A22",
+       "rgba(60,0,30,.50)", "rgba(255,255,255,.55)", "rgba(0,110,70,.40)",
+       _c("#8FF5C8", "#3A0A22", "#9A1048", "#3A0A22", "#3A0A22", "#9A1048", "#FFFFFF", "rgba(58,10,34,.32)", "#3A0A22", "#8FF5C8", "#3A0A22"),
+       _c("#FEFDFE", "#2A0A1A", "#B01D5E", "#2A0A1A", "#4A2A3A", "#B01D5E", "#FFFFFF", "rgba(42,10,26,.22)", "#B01D5E", "#FFFFFF", "#B01D5E"),
+       _c("#5A1033", "#FEFDFE", "#8FF5C8", "#FEFDFE", "#EBC9D8", "#8FF5C8", "#3A0A22", "rgba(254,253,254,.28)", "#8FF5C8", "#3A0A22", "#8FF5C8", "2px solid #8A2A5A")),
+ 19: _p(19, "Azure Navy / Snowy White / Coral Red", "#24508F", "#FEFDFE", "#FD614B", "#0E2240",
+       "rgba(0,10,40,.55)", "rgba(255,255,255,.50)", "rgba(120,20,10,.50)",
+       _c("#FD614B", "#0E2240", "#0E2240", "#0E2240", "#0E2240", "#0E2240", "#FFFFFF", "rgba(14,34,64,.32)", "#0E2240", "#FFFFFF", "#0E2240"),
+       _c("#FEFDFE", "#0E2240", "#C23A27", "#0E2240", "#2A3F5F", "#C23A27", "#FFFFFF", "rgba(14,34,64,.22)", "#C23A27", "#FFFFFF", "#C23A27"),
+       _c("#173A6A", "#FFFFFF", "#FF8A78", "#FFFFFF", "#C5D3E8", "#FF8A78", "#0E2240", "rgba(255,255,255,.28)", "#FF8A78", "#0E2240", "#FF8A78", "2px solid #3A6AAA")),
+})
