@@ -92,3 +92,21 @@ PALS.update({
        _c("#FFFFFF", "#0B2A4A", "#B0147F", "#0B2A4A", "#355070", "#B0147F", "#FFFFFF", "rgba(11,42,74,.22)", "#B0147F", "#FFFFFF", "#B0147F"),
        _c("#0B3A6A", "#FFFFFF", "#FF8AD8", "#FFFFFF", "#C2D6EA", "#FF8AD8", "#0B2A4A", "rgba(255,255,255,.28)", "#FF8AD8", "#0B2A4A", "#FF8AD8", "2px solid #2E6AA8")),
 })
+
+PALS.update({
+ 29: _p(29, "Midnight Black / Electric Blue / Cantaloupe Orange", "#0C0C0C", "#FFFFFF", "#2F94DD", "#0C0C0C",
+       "rgba(0,0,0,.70)", "rgba(255,255,255,.45)", "rgba(0,40,90,.45)",
+       _c("#FF7350", "#0C0C0C", "#0C0C0C", "#0C0C0C", "#0C0C0C", "#0C0C0C", "#FFFFFF", "rgba(12,12,12,.32)", "#0C0C0C", "#FF7350", "#0C0C0C"),
+       _c("#E4F1FB", "#0C0C0C", "#14609A", "#0C0C0C", "#2A3A48", "#14609A", "#FFFFFF", "rgba(12,12,12,.22)", "#14609A", "#FFFFFF", "#14609A"),
+       _c("#1A1A1A", "#FFFFFF", "#2F94DD", "#FFFFFF", "#C8C8C8", "#2F94DD", "#0C0C0C", "rgba(255,255,255,.28)", "#2F94DD", "#0C0C0C", "#2F94DD", "2px solid #3A3A3A")),
+ 38: _p(38, "Raspberry Pink / Pale Pink / Butter Yellow", "#BC164D", "#FFFFFF", "#FFE164", "#3A0716",
+       "rgba(60,0,20,.50)", "rgba(255,255,255,.55)", "rgba(110,80,0,.40)",
+       _c("#FFD0DF", "#3A0716", "#A3103F", "#3A0716", "#3A0716", "#A3103F", "#FFFFFF", "rgba(58,7,22,.30)", "#3A0716", "#FFD0DF", "#3A0716"),
+       _c("#FFE164", "#3A0716", "#A3103F", "#3A0716", "#4A2A18", "#A3103F", "#FFFFFF", "rgba(58,7,22,.24)", "#A3103F", "#FFFFFF", "#A3103F"),
+       _c("#7A0E33", "#FFFFFF", "#FFE164", "#FFFFFF", "#F2CCD8", "#FFE164", "#3A0716", "rgba(255,255,255,.28)", "#FFE164", "#3A0716", "#FFE164", "2px solid #A33A5E")),
+ 40: _p(40, "Obsidian Black / Ice Grey / Racing Red", "#111217", "#FFFFFF", "#E01B34", "#FFFFFF",
+       "rgba(0,0,0,.70)", "rgba(255,255,255,.40)", "rgba(100,0,10,.50)",
+       _c("#E01B34", "#FFFFFF", "#FFFFFF", "#FFFFFF", "#FFFFFF", "#FFFFFF", "#111217", "rgba(255,255,255,.40)", "#FFFFFF", "#E01B34", "#FFFFFF"),
+       _c("#DFE5EB", "#111217", "#B5102A", "#111217", "#3A3F4A", "#B5102A", "#FFFFFF", "rgba(17,18,23,.22)", "#B5102A", "#FFFFFF", "#B5102A"),
+       _c("#1D1F27", "#F2F4F7", "#FF5A6E", "#F2F4F7", "#C5CAD4", "#FF5A6E", "#111217", "rgba(242,244,247,.28)", "#FF5A6E", "#111217", "#FF5A6E", "2px solid #3A3D4A")),
+})
