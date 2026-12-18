@@ -36,6 +36,21 @@ def capture(card):
     return Image.open(hi).convert("RGB")
 
 
+def capture_novs(card):
+    """대비 카드: VS 동그라미를 숨긴 배경(확대 중 칸 가장자리에 비치는 것 방지). VS 없으면 None."""
+    src = open(f"{ROOT}/02_bento/card_{card:02d}.html", encoding="utf-8").read()
+    if "class='vs'" not in src: return None
+    tmp = f"{ROOT}/02_bento/_novs_{card:02d}.html"
+    open(tmp, "w", encoding="utf-8").write(src.replace("</head>", "<style>.vs{display:none!important}</style></head>", 1))
+    hi = f"{OUT}/card_{card:02d}_novs.png"
+    subprocess.run(["google-chrome", "--headless", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
+                    f"--force-device-scale-factor={S}", "--window-size=1080,1920", f"--screenshot={hi}",
+                    f"file://{tmp}"], check=True, capture_output=True)
+    full = Image.open(hi).convert("RGB"); full.load()
+    os.remove(tmp); os.remove(hi)
+    return full
+
+
 def render(card):
     words = json.load(open(f"{ROOT}/audio/words_card_{card:02d}.json"))
     items = [(w["segments"][0][0], w["segments"][-1][1]) for w in words]
@@ -53,10 +68,13 @@ def render(card):
     zo = [min(0.35, max(0.15, (zi[k + 1] - ze[k]) if k < 3 else 0.35)) for k in range(4)]
     hi = capture(card)
     bg = hi.resize((W, H), Image.LANCZOS)
+    novs_hi = capture_novs(card)
+    bg_novs = novs_hi.resize((W, H), Image.LANCZOS) if novs_hi is not None else None
+    cell_src = novs_hi if novs_hi is not None else hi
     black = Image.new("RGB", (W, H), (0, 0, 0))
     cells = []
     for (x, y, w, h) in CELLS:
-        c = hi.crop((int(x * S), int(y * S), int((x + w) * S), int((y + h) * S))).convert("RGBA")
+        c = cell_src.crop((int(x * S), int(y * S), int((x + w) * S), int((y + h) * S))).convert("RGBA")
         m = Image.new("L", c.size, 0)
         ImageDraw.Draw(m).rounded_rectangle((0, 0, c.width - 1, c.height - 1), 44 * S, fill=255)
         c.putalpha(m); cells.append(c)
@@ -78,7 +96,8 @@ def render(card):
     for f in range(nfr):
         t = f / FPS
         k, pr = max(((k, prog(k, t)) for k in range(4)), key=lambda a: a[1])
-        fr = (Image.blend(bg, black, 0.62 * pr) if pr > 0 else bg.copy()).convert("RGBA")
+        base = Image.blend(bg, bg_novs, min(1.0, pr * 3)) if (bg_novs is not None and pr > 0) else bg
+        fr = (Image.blend(base, black, 0.62 * pr) if pr > 0 else bg.copy()).convert("RGBA")
         if pr > 0:
             x, y, w, h = CELLS[k]; mg = 1 + (MAG[k] - 1) * pr
             cx = (x + w / 2) + (TX - (x + w / 2)) * pr; cy = (y + h / 2) + (TY - (y + h / 2)) * pr
