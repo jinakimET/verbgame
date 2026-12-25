@@ -14,6 +14,7 @@ def cr(a, b):
 
 # cell roles: bg, term, mean, sub(example), ko(translation), hl, hlfg, line, chip, chipfg, tag(outline color), border
 PAL = {1: {'no': 24, 'name': 'Slate Blue', 'bg': '#27374D', 'head': '#DDE6ED', 'pill': '#DDE6ED', 'pillfg': '#27374D', 'pillshadow': 'rgba(0,0,0,.45)', 'pillhi': 'rgba(255,255,255,.45)', 'pilldark': 'rgba(0,0,0,.28)', 'A': {'bg': '#9DB2BF', 'term': '#16202F', 'mean': '#16202F', 'sub': '#16202F', 'ko': '#16202F', 'hl': '#27374D', 'hlfg': '#FFFFFF', 'line': 'rgba(22,32,47,.35)', 'chip': '#27374D', 'chipfg': '#FFFFFF', 'tag': '#16202F', 'border': 'none'}, 'B': {'bg': '#DDE6ED', 'term': '#1B283A', 'mean': '#3D566B', 'sub': '#1B283A', 'ko': '#1B283A', 'hl': '#3D566B', 'hlfg': '#FFFFFF', 'line': 'rgba(27,40,58,.25)', 'chip': '#3D566B', 'chipfg': '#FFFFFF', 'tag': '#3D566B', 'border': 'none'}, 'C': {'bg': '#4A6275', 'term': '#FFFFFF', 'mean': '#FFFFFF', 'sub': '#FFFFFF', 'ko': '#FFFFFF', 'hl': '#DDE6ED', 'hlfg': '#1B283A', 'line': 'rgba(255,255,255,.35)', 'chip': '#DDE6ED', 'chipfg': '#1B283A', 'tag': '#FFFFFF', 'border': '2px solid #9DB2BF'}}, 2: {'no': 26, 'name': 'Emerald / White / Tangerine', 'bg': '#0F5C45', 'head': '#FFFFFF', 'pill': '#F28C28', 'pillfg': '#121212', 'pillshadow': 'rgba(0,0,0,.45)', 'pillhi': 'rgba(255,255,255,.45)', 'pilldark': 'rgba(0,0,0,.28)', 'A': {'bg': '#F28C28', 'term': '#121212', 'mean': '#121212', 'sub': '#121212', 'ko': '#121212', 'hl': '#121212', 'hlfg': '#FFFFFF', 'line': 'rgba(0,0,0,.3)', 'chip': '#121212', 'chipfg': '#FFFFFF', 'tag': '#121212', 'border': 'none'}, 'B': {'bg': '#FFFFFF', 'term': '#121212', 'mean': '#0F5C45', 'sub': '#121212', 'ko': '#121212', 'hl': '#0F5C45', 'hlfg': '#FFFFFF', 'line': 'rgba(0,0,0,.18)', 'chip': '#0F5C45', 'chipfg': '#FFFFFF', 'tag': '#0F5C45', 'border': 'none'}, 'C': {'bg': '#072E22', 'term': '#FFFFFF', 'mean': '#F28C28', 'sub': '#FFFFFF', 'ko': '#FFFFFF', 'hl': '#F28C28', 'hlfg': '#121212', 'line': 'rgba(255,255,255,.28)', 'chip': '#F28C28', 'chipfg': '#121212', 'tag': '#F28C28', 'border': '2px solid #2C8266'}}, 3: {'no': 38, 'name': 'Raspberry / Pale Pink / Butter Yellow', 'bg': '#BC164D', 'head': '#FFFFFF', 'pill': '#FFE164', 'pillfg': '#3A0618', 'pillshadow': 'rgba(0,0,0,.45)', 'pillhi': 'rgba(255,255,255,.45)', 'pilldark': 'rgba(0,0,0,.28)', 'A': {'bg': '#FFE164', 'term': '#3A0618', 'mean': '#9C0F3F', 'sub': '#3A0618', 'ko': '#3A0618', 'hl': '#9C0F3F', 'hlfg': '#FFFFFF', 'line': 'rgba(58,6,24,.28)', 'chip': '#9C0F3F', 'chipfg': '#FFFFFF', 'tag': '#9C0F3F', 'border': 'none'}, 'B': {'bg': '#FFD0DF', 'term': '#3A0618', 'mean': '#9C0F3F', 'sub': '#3A0618', 'ko': '#3A0618', 'hl': '#9C0F3F', 'hlfg': '#FFFFFF', 'line': 'rgba(58,6,24,.25)', 'chip': '#9C0F3F', 'chipfg': '#FFFFFF', 'tag': '#9C0F3F', 'border': 'none'}, 'C': {'bg': '#4A0820', 'term': '#FFFFFF', 'mean': '#FFE164', 'sub': '#FFFFFF', 'ko': '#FFFFFF', 'hl': '#FFE164', 'hlfg': '#3A0618', 'line': 'rgba(255,255,255,.28)', 'chip': '#FFE164', 'chipfg': '#3A0618', 'tag': '#FFE164', 'border': '2px solid #E35B86'}}, 4: {'no': 40, 'name': 'Obsidian / Ice Grey / Racing Red', 'bg': '#111217', 'head': '#DFE5EB', 'pill': '#C8162E', 'pillfg': '#FFFFFF', 'pillshadow': 'rgba(0,0,0,.45)', 'pillhi': 'rgba(255,255,255,.45)', 'pilldark': 'rgba(0,0,0,.28)', 'A': {'bg': '#C8162E', 'term': '#FFFFFF', 'mean': '#FFFFFF', 'sub': '#FFFFFF', 'ko': '#FFFFFF', 'hl': '#DFE5EB', 'hlfg': '#111217', 'line': 'rgba(255,255,255,.4)', 'chip': '#DFE5EB', 'chipfg': '#111217', 'tag': '#FFFFFF', 'border': 'none'}, 'B': {'bg': '#DFE5EB', 'term': '#111217', 'mean': '#B0122A', 'sub': '#111217', 'ko': '#111217', 'hl': '#B0122A', 'hlfg': '#FFFFFF', 'line': 'rgba(17,18,23,.22)', 'chip': '#B0122A', 'chipfg': '#FFFFFF', 'tag': '#B0122A', 'border': 'none'}, 'C': {'bg': '#252833', 'term': '#FFFFFF', 'mean': '#FF7A88', 'sub': '#FFFFFF', 'ko': '#FFFFFF', 'hl': '#FF7A88', 'hlfg': '#111217', 'line': 'rgba(255,255,255,.28)', 'chip': '#FF7A88', 'chipfg': '#111217', 'tag': '#FF7A88', 'border': '2px solid #4A4F61'}}, 5: {'no': 36, 'name': 'Grey / Deep Violet / Gold', 'bg': '#58457C', 'head': '#FFFFFF', 'pill': '#B9A07A', 'pillfg': '#1C1430', 'pillshadow': 'rgba(0,0,0,.45)', 'pillhi': 'rgba(255,255,255,.45)', 'pilldark': 'rgba(0,0,0,.28)', 'A': {'bg': '#B9A07A', 'term': '#1C1430', 'mean': '#1C1430', 'sub': '#1C1430', 'ko': '#1C1430', 'hl': '#3D2E5C', 'hlfg': '#FFFFFF', 'line': 'rgba(28,20,48,.3)', 'chip': '#3D2E5C', 'chipfg': '#FFFFFF', 'tag': '#1C1430', 'border': 'none'}, 'B': {'bg': '#CDCCCD', 'term': '#1C1430', 'mean': '#4A3870', 'sub': '#1C1430', 'ko': '#1C1430', 'hl': '#4A3870', 'hlfg': '#FFFFFF', 'line': 'rgba(28,20,48,.25)', 'chip': '#4A3870', 'chipfg': '#FFFFFF', 'tag': '#4A3870', 'border': 'none'}, 'C': {'bg': '#2A2040', 'term': '#FFFFFF', 'mean': '#D2BC97', 'sub': '#FFFFFF', 'ko': '#FFFFFF', 'hl': '#D2BC97', 'hlfg': '#1C1430', 'line': 'rgba(255,255,255,.28)', 'chip': '#D2BC97', 'chipfg': '#1C1430', 'tag': '#D2BC97', 'border': '2px solid #8A74B4'}}}
+PAL.update({int(k):v for k,v in json.load(open(f"{ROOT}/01_news/palettes_extra.json")).items()})
 for p in PAL.values(): p["D"] = p["A"]
 
 TERM_HTML = {"2D": "be<br>thwarted by"}
@@ -107,6 +108,16 @@ body{{background:{p['bg']};font-family:'Noto Sans CJK KR','Noto Sans KR',sans-se
 {''.join(cells)}
 <div class="handle">지나쌤영어  @jina.ssam_english</div>
 <script>
+document.querySelectorAll('.cell').forEach(c=>{{
+  const t=c.querySelector('.term'), en=c.querySelector('.en'), ko=c.querySelector('.ko');
+  const px=e=>parseFloat(getComputedStyle(e).fontSize);
+  const wide=e=>e.scrollWidth>e.clientWidth+1;
+  while(wide(t)&&px(t)>36) t.style.fontSize=(px(t)-2)+'px';
+  if(wide(en)) en.querySelectorAll('.nw').forEach(n=>n.style.whiteSpace='normal');
+  const over=()=>ko.getBoundingClientRect().bottom>c.getBoundingClientRect().bottom-34;
+  while(over()&&px(t)>46) t.style.fontSize=(px(t)-2)+'px';
+  while(over()&&px(en)>25) en.style.fontSize=(px(en)-1)+'px';
+}});
 const r={{}};
 document.querySelectorAll('.cell').forEach(c=>{{
   const cb=c.getBoundingClientRect(); const pad=34;
@@ -130,7 +141,7 @@ def chrome(args):
 
 cards_json = []
 allbad = []
-for card in (1, 2, 3, 4, 5):
+for card in [int(x) for x in os.environ.get('CARDS', ','.join(map(str,range(1,21)))).split(',')]:
     path, items = build(card)
     res, bad = check(card); allbad += bad
     dom = chrome(["--virtual-time-budget=3000", "--dump-dom", f"file://{path}"]).stdout

@@ -64,6 +64,16 @@ body{background:#BC164D;font-family:'Noto Sans CJK KR','Noto Sans KR',sans-serif
 </div>
 <div class="handle">지나쌤영어  @jina.ssam_english</div>
 <script>
+document.querySelectorAll('.cell').forEach(c=>{
+  const t=c.querySelector('.term'), en=c.querySelector('.en'), ko=c.querySelector('.ko');
+  const px=e=>parseFloat(getComputedStyle(e).fontSize);
+  const wide=e=>e.scrollWidth>e.clientWidth+1;
+  while(wide(t)&&px(t)>36) t.style.fontSize=(px(t)-2)+'px';
+  if(wide(en)) en.querySelectorAll('.nw').forEach(n=>n.style.whiteSpace='normal');
+  const over=()=>ko.getBoundingClientRect().bottom>c.getBoundingClientRect().bottom-34;
+  while(over()&&px(t)>46) t.style.fontSize=(px(t)-2)+'px';
+  while(over()&&px(en)>25) en.style.fontSize=(px(en)-1)+'px';
+});
 const r={};
 document.querySelectorAll('.cell').forEach(c=>{
   const cb=c.getBoundingClientRect(); const pad=34;
