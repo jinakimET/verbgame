@@ -1,0 +1,222 @@
+[
+ {
+  "id": "1A",
+  "card": 1,
+  "slot": "A",
+  "term": "be stranded",
+  "type": "표현",
+  "meaning_ko": "발이 묶이다",
+  "highlight": "were stranded",
+  "example_en": "Many travelers were stranded at the airport overnight.",
+  "example_ko": "많은 여행객이 밤새 공항에 발이 묶였다."
+ },
+ {
+  "id": "1B",
+  "card": 1,
+  "slot": "B",
+  "term": "disruption",
+  "type": "단어",
+  "meaning_ko": "차질",
+  "highlight": "disruption",
+  "example_en": "The snow caused serious disruption to train services.",
+  "example_ko": "눈 때문에 열차 운행에 심각한 차질이 생겼다."
+ },
+ {
+  "id": "1C",
+  "card": 1,
+  "slot": "C",
+  "term": "treacherous",
+  "type": "단어",
+  "meaning_ko": "매우 위험한",
+  "highlight": "treacherous",
+  "example_en": "Icy roads made the drive home treacherous.",
+  "example_ko": "빙판길 때문에 집에 가는 운전길이 아주 위험했다."
+ },
+ {
+  "id": "1D",
+  "card": 1,
+  "slot": "D",
+  "term": "wipe out power",
+  "type": "표현",
+  "meaning_ko": "전기를 끊어 놓다",
+  "highlight": "wiped out power",
+  "example_en": "Strong winds wiped out power to the whole street.",
+  "example_ko": "강풍이 거리 전체의 전기를 끊어 놓았다."
+ },
+ {
+  "id": "2A",
+  "card": 2,
+  "slot": "A",
+  "term": "head out for",
+  "type": "표현",
+  "meaning_ko": "~하러 나서다",
+  "highlight": "headed out for",
+  "example_en": "We headed out for a walk after dinner.",
+  "example_ko": "우리는 저녁을 먹고 산책하러 나섰다."
+ },
+ {
+  "id": "2B",
+  "card": 2,
+  "slot": "B",
+  "term": "urgent",
+  "type": "단어",
+  "meaning_ko": "긴급한",
+  "highlight": "urgent",
+  "example_en": "The roof needs urgent repairs before winter.",
+  "example_ko": "지붕은 겨울이 오기 전에 긴급히 수리해야 한다."
+ },
+ {
+  "id": "2C",
+  "card": 2,
+  "slot": "C",
+  "term": "stable",
+  "type": "단어",
+  "meaning_ko": "안정적인",
+  "highlight": "stable",
+  "example_en": "The patient is now in a stable condition.",
+  "example_ko": "그 환자는 이제 안정적인 상태다."
+ },
+ {
+  "id": "2D",
+  "card": 2,
+  "slot": "D",
+  "term": "be thwarted by",
+  "type": "표현",
+  "meaning_ko": "~에 가로막히다",
+  "highlight": "were thwarted by",
+  "example_en": "Our picnic plans were thwarted by heavy rain.",
+  "example_ko": "우리의 소풍 계획은 폭우에 가로막혔다."
+ },
+ {
+  "id": "3A",
+  "card": 3,
+  "slot": "A",
+  "term": "accuse A of B",
+  "type": "표현",
+  "meaning_ko": "A를 B로 비난하다",
+  "highlight": "accused",
+  "example_en": "He accused his partner of breaking the promise.",
+  "example_ko": "그는 동업자가 약속을 어겼다고 비난했다."
+ },
+ {
+  "id": "3B",
+  "card": 3,
+  "slot": "B",
+  "term": "ceasefire",
+  "type": "단어",
+  "meaning_ko": "휴전",
+  "highlight": "ceasefire",
+  "example_en": "Both sides agreed to a short ceasefire.",
+  "example_ko": "양측은 짧은 휴전에 합의했다."
+ },
+ {
+  "id": "3C",
+  "card": 3,
+  "slot": "C",
+  "term": "violate",
+  "type": "단어",
+  "meaning_ko": "위반하다",
+  "highlight": "violate",
+  "example_en": "You can be fined if you violate the rules.",
+  "example_ko": "규칙을 위반하면 벌금을 낼 수 있다."
+ },
+ {
+  "id": "3D",
+  "card": 3,
+  "slot": "D",
+  "term": "take effect",
+  "type": "표현",
+  "meaning_ko": "발효되다, 효력이 생기다",
+  "highlight": "take effect",
+  "example_en": "The new rule will take effect next month.",
+  "example_ko": "새 규정은 다음 달부터 시행된다."
+ },
+ {
+  "id": "4A",
+  "card": 4,
+  "slot": "A",
+  "term": "make history",
+  "type": "표현",
+  "meaning_ko": "역사를 쓰다",
+  "highlight": "made history",
+  "example_en": "The young swimmer made history at the games.",
+  "example_ko": "그 어린 수영 선수는 대회에서 역사를 썼다."
+ },
+ {
+  "id": "4B",
+  "card": 4,
+  "slot": "B",
+  "term": "recover",
+  "type": "단어",
+  "meaning_ko": "회수하다, 되찾다",
+  "highlight": "recovered",
+  "example_en": "Police recovered the stolen bike.",
+  "example_ko": "경찰이 도난당한 자전거를 되찾았다."
+ },
+ {
+  "id": "4C",
+  "card": 4,
+  "slot": "C",
+  "term": "orbit",
+  "type": "단어",
+  "meaning_ko": "궤도",
+  "highlight": "orbit",
+  "example_en": "The satellite is now in orbit around the Earth.",
+  "example_ko": "그 위성은 지금 지구 궤도를 돌고 있다."
+ },
+ {
+  "id": "4D",
+  "card": 4,
+  "slot": "D",
+  "term": "for the first time ever",
+  "type": "표현",
+  "meaning_ko": "사상 처음으로",
+  "highlight": "for the first time ever",
+  "example_en": "Our team reached the final for the first time ever.",
+  "example_ko": "우리 팀은 사상 처음으로 결승에 올랐다."
+ },
+ {
+  "id": "5A",
+  "card": 5,
+  "slot": "A",
+  "term": "decline to say",
+  "type": "표현",
+  "meaning_ko": "말을 아끼다",
+  "highlight": "declined to say",
+  "example_en": "The manager declined to say when the store would reopen.",
+  "example_ko": "매니저는 가게가 언제 다시 열지 말을 아꼈다."
+ },
+ {
+  "id": "5B",
+  "card": 5,
+  "slot": "B",
+  "term": "retaliation",
+  "type": "단어",
+  "meaning_ko": "보복",
+  "highlight": "retaliation",
+  "example_en": "The tariffs were raised in retaliation.",
+  "example_ko": "보복 조치로 관세가 올랐다."
+ },
+ {
+  "id": "5C",
+  "card": 5,
+  "slot": "C",
+  "term": "restrict",
+  "type": "단어",
+  "meaning_ko": "제한하다",
+  "highlight": "restricts",
+  "example_en": "The school restricts phone use during class.",
+  "example_ko": "그 학교는 수업 중 휴대폰 사용을 제한한다."
+ },
+ {
+  "id": "5D",
+  "card": 5,
+  "slot": "D",
+  "term": "weigh a ban",
+  "type": "표현",
+  "meaning_ko": "금지를 검토하다",
+  "highlight": "weighing a ban",
+  "example_en": "The city is weighing a ban on plastic bags.",
+  "example_ko": "시는 비닐봉지 금지를 검토하고 있다."
+ }
+]
