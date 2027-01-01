@@ -57,6 +57,7 @@ def example_html(e, c):
     assert hl in en, (e["id"], hl)
     style = (f"color:{c['hlfg']};background:{c['hl']};border-radius:8px;padding:0 8px;"
              "-webkit-box-decoration-break:clone;box-decoration-break:clone")
+    if e.get("hl_nowrap"): style += ";white-space:nowrap"
     i = en.index(hl); j = i+len(hl)
     # glue trailing punctuation to the last highlighted word
     m = re.match(r"[.,!?;:]+", en[j:]); punct = m.group(0) if m else ""
