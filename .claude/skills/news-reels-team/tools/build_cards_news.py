@@ -83,7 +83,7 @@ def build(card):
   <div class="term {cls}" style="color:{c['term']};{('font-size:'+str(e['term_size'])+'px') if e.get('term_size') else ''}">{term}</div>
   <div class="mean" style="color:{c['mean']}">{glue(e['meaning_ko'])}</div>
   <div class="line" style="background:{c['line']}"></div>
-  <div class="en" style="color:{c['sub']}">{example_html(e, c)}</div>
+  <div class="en" style="color:{c['sub']}{(';font-size:'+str(e['en_size'])+'px') if e.get('en_size') else ''}">{example_html(e, c)}</div>
   <div class="ko" style="color:{c['ko']}">{glue(e['example_ko'])}</div>
 </div>""")
     title = next((e["card_title"] for e in items if e.get("card_title")), "뉴스에서 듣는 영어 4가지.")

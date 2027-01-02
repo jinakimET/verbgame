@@ -1,0 +1,6 @@
+(카드 32~36 음성 스크립트 — 표현 / 영어 문장 / 한글, ElevenLabs eleven_v4 Bella로 생성)
+[32] back to square one / We are back to square one. / on the same page / We are on the same page. / give way to / Anger gave way to grief. / elephant in the room / Debt is the elephant in the room.
+[33] come under scrutiny / Banks came under scrutiny. / gain traction / The idea gained traction. / speak out / Teachers spoke out. / crack down on / Police crack down on fraud.
+[34] account for / Exports account for half. / bring about / Reform brought about change. / take over / A rival took over the firm. / lay off / The firm laid off 500 staff.
+[35] step down / The CEO will step down. / step up / Police stepped up patrols. / rule out / He ruled out a run. / single out / Critics singled out the mayor.
+[36] in jeopardy / Thousands of jobs are in jeopardy. / brace for / Towns brace for floods. / go off / The alarm went off. / wear off / The effect wears off.
